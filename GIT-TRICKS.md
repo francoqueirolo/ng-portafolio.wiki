@@ -1,6 +1,6 @@
-**Remove untracked directories **
+**Remove untracked directories**
 git clean -fd
 
-**Remove only untracked files **
+**Remove only untracked files**
 git clean -fX 
 
