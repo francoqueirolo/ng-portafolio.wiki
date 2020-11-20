@@ -1,5 +1,5 @@
 ## Some tricks about git
-#### untracked files
+### untracked files
 
 **Remove untracked directories**
 
