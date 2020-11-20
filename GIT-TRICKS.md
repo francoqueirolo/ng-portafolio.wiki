@@ -1,3 +1,6 @@
+### GIT
+## Some tricks baout git
+
 **Remove untracked directories**
 
 git clean -fd
